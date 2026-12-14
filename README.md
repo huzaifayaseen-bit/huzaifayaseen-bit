@@ -1,12 +1,14 @@
 # Huzaifa Yasin
 
+![Building AI applications and full-stack web projects](./assets/profile-banner.svg)
+
 **Computer Engineering student at SSUET · Class of 2027 · Karachi, Pakistan**
 
 I build AI applications and full-stack web projects. I'm interested in how multi-agent workflows connect to real product features like task tracking, activity logs, and persistent storage.
 
 **Open to software engineering and applied AI internships.**
 
-## Selected projects
+## 🚀 Selected projects
 
 | Project | What it does |
 | --- | --- |
@@ -14,12 +16,12 @@ I build AI applications and full-stack web projects. I'm interested in how multi
 | [Multi-Tenant E-Commerce SaaS](https://github.com/huzaifayaseen-bit/ecommerce-saas) | A Phase 1 SaaS project covering company onboarding, admin approvals, and tenant-scoped access with Next.js, FastAPI, and PostgreSQL. |
 | [Emilia Studio](https://github.com/huzaifayaseen-bit/artwork_portfolio) | An artist portfolio with a filterable gallery, commission pricing calculator, and brief builder, built with Next.js and TypeScript. |
 
-## Other work
+## 🎮 Other work
 
 - **CareerVerse** is a comic-inspired dashboard for tracking job applications from application through interview and offer.
 - [**The Last Delivery**](https://github.com/huzaifayaseen-bit/TheLastDelivery) is a Unity and C# game prototype where I'm exploring movement and climbing mechanics.
 
-## Technologies
+## 🛠️ Technologies
 
 **Frontend** · TypeScript, Next.js, React, Tailwind CSS  
 **Backend and data** · Python, FastAPI, PostgreSQL, SQLAlchemy  
