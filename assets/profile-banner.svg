@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176">
+  <title>Building AI applications and full-stack web projects</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101a2b"/>
+      <stop offset="1" stop-color="#212c4e"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#6ee7f9"/>
+      <stop offset="1" stop-color="#b4a5ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .headline { animation: float-in 3.6s ease-in-out; }
+    .spark { animation: drift 3.6s ease-in-out; }
+    @keyframes float-in {
+      0% { opacity: .72; transform: translateY(5px); }
+      42% { opacity: 1; transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .headline, .spark { animation: none; }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="174" rx="22" fill="url(#background)" stroke="#536686" stroke-width="2"/>
+  <path d="M40 127h120m580 0h120M60 48h80m620 0h80" stroke="#536686" fill="none" opacity=".55"/>
+  <g class="spark" fill="url(#accent)">
+    <path d="M110 67l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+    <path d="M790 71l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+  </g>
+  <text class="headline" x="450" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="37" font-weight="700" fill="#f1f6ff">Building AI applications</text>
+  <text x="450" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" fill="#bde6ff">and full-stack web projects</text>
+</svg>
