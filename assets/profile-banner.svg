@@ -1,37 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176">
-  <title>Building AI applications and full-stack web projects</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+  <title id="title">Huzaifa Yasin · Applied AI and full-stack engineering</title>
+  <desc id="desc">An exploded isometric AI processor above a circuit board, with cyan and violet leads and a softly lit neural core.</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#101a2b"/>
-      <stop offset="1" stop-color="#212c4e"/>
-    </linearGradient>
-    <linearGradient id="accent">
-      <stop stop-color="#6ee7f9"/>
-      <stop offset="1" stop-color="#b4a5ff"/>
-    </linearGradient>
+    <linearGradient id="scene" x2="100%" y2="100%"><stop stop-color="#08111f"/><stop offset=".58" stop-color="#121d33"/><stop offset="1" stop-color="#211e3f"/></linearGradient>
+    <linearGradient id="board" x2="100%" y2="100%"><stop stop-color="#243a61"/><stop offset="1" stop-color="#252a51"/></linearGradient>
+    <linearGradient id="chip" x2="100%" y2="100%"><stop stop-color="#344975"/><stop offset="1" stop-color="#535083"/></linearGradient>
+    <linearGradient id="die" x2="100%" y2="100%"><stop stop-color="#7cf2f7"/><stop offset=".52" stop-color="#519af1"/><stop offset="1" stop-color="#a88df7"/></linearGradient>
+    <radialGradient id="atmosphere"><stop stop-color="#5676fc" stop-opacity=".24"/><stop offset="1" stop-color="#5676fc" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9bacd1" opacity=".19"/></pattern>
+    <clipPath id="frame"><rect width="900" height="340" rx="20"/></clipPath>
   </defs>
   <style>
-    .headline { animation: float-in 3.6s ease-in-out; }
-    .spark { animation: drift 3.6s ease-in-out; }
-    @keyframes float-in {
-      0% { opacity: .72; transform: translateY(5px); }
-      42% { opacity: 1; transform: translateY(-6px); }
-      100% { transform: translateY(0); }
-    }
-    @keyframes drift {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-9px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .headline, .spark { animation: none; }
-    }
+    .chip-assembly { animation: assemble 3.8s cubic-bezier(.22,.75,.25,1); }
+    .signal { animation: signal 3.8s ease-in-out; }
+    @keyframes assemble { 0% { transform: translateY(-18px); } 60% { transform: translateY(3px); } 100% { transform: translateY(0); } }
+    @keyframes signal { 0% { opacity: .36; } 68% { opacity: 1; } 100% { opacity: .85; } }
+    @media (prefers-reduced-motion: reduce) { .chip-assembly, .signal { animation: none; } }
   </style>
-  <rect x="1" y="1" width="898" height="174" rx="22" fill="url(#background)" stroke="#536686" stroke-width="2"/>
-  <path d="M40 127h120m580 0h120M60 48h80m620 0h80" stroke="#536686" fill="none" opacity=".55"/>
-  <g class="spark" fill="url(#accent)">
-    <path d="M110 67l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
-    <path d="M790 71l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="340" fill="url(#scene)"/>
+    <rect x="448" width="452" height="340" fill="url(#dots)"/>
+    <ellipse cx="687" cy="171" rx="252" ry="188" fill="url(#atmosphere)"/>
+    <path d="M48 49h36m8 0h9m8 0h6" stroke="#7febf6" stroke-width="3" stroke-linecap="round"/>
+    <text x="48" y="87" font-family="system-ui, sans-serif" font-size="16" letter-spacing="2.8" font-weight="650" fill="#99deef">COMPUTER ENGINEERING ’27</text>
+    <text x="46" y="151" font-family="system-ui, sans-serif" font-size="53" font-weight="750" fill="#f5f7ff">Applied AI</text>
+    <text x="46" y="211" font-family="system-ui, sans-serif" font-size="53" font-weight="750" fill="#f5f7ff">&amp; Full-stack</text>
+    <path d="M48 239h326" stroke="#66799e" stroke-opacity=".55"/>
+    <text x="48" y="273" font-family="system-ui, sans-serif" font-size="20" fill="#c0cfe5">Next.js  ·  Python  ·  FastAPI</text>
+    <text x="48" y="303" font-family="system-ui, sans-serif" font-size="17" fill="#a4c3e2">SSUET  /  Karachi, Pakistan</text>
+    <g><polyline points="662,105 929,223" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="664,105 433,242" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="639,119 906,237" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="690,117 460,253" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="616,132 883,250" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="717,129 486,265" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="593,146 860,264" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="743,140 513,277" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="570,160 838,277" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="770,152 539,288" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="547,173 815,291" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="796,164 566,300" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="525,187 792,304" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="823,176 592,312" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="502,200 769,318" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="849,187 619,324" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="479,214 746,332" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="876,199 645,335" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="456,227 723,345" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="902,211 672,347" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="433,241 700,359" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/><polyline points="929,222 698,359" fill="none" stroke="#7793bd" stroke-width="1" opacity=".16" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <ellipse cx="680" cy="253" rx="170" ry="38" fill="#080d1e" opacity=".37"/>
+    <polygon points="501,229 694,314 694,329 501,244" fill="#1e3154" stroke="#5d75a2" stroke-width="1.25" stroke-linejoin="round"/><polygon points="862,215 694,314 694,329 862,230" fill="#28365d" stroke="#5d75a2" stroke-width="1.25" stroke-linejoin="round"/><polygon points="668,130 862,215 694,314 501,229" fill="url(#board)" stroke="#5d75a2" stroke-width="1.25" stroke-linejoin="round"/>
+    <polygon points="520,219 693,295 693,304 520,228" fill="#254269" stroke="#7591ba" stroke-width="1.25" stroke-linejoin="round"/><polygon points="843,207 693,295 693,304 843,216" fill="#39355f" stroke="#7591ba" stroke-width="1.25" stroke-linejoin="round"/><polygon points="669,131 843,207 693,295 520,219" fill="url(#board)" stroke="#7591ba" stroke-width="1.25" stroke-linejoin="round"/>
+    <g class="signal" opacity=".85"><polyline points="585,208 564,220 559,232" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="775,201 800,212 822,214" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="559" cy="232" r="2.5" fill="#9cf0fb"/><circle cx="822" cy="214" r="2.5" fill="#b5a1ff"/>
+<polyline points="602,215 575,232 576,239" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="760,210 791,224 807,223" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="576" cy="239" r="2.5" fill="#9cf0fb"/><circle cx="807" cy="223" r="2.5" fill="#b5a1ff"/>
+<polyline points="619,223 586,243 593,247" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="745,218 783,235 792,232" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="593" cy="247" r="2.5" fill="#9cf0fb"/><circle cx="792" cy="232" r="2.5" fill="#b5a1ff"/>
+<polyline points="637,231 616,243 611,255" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="730,227 755,239 777,241" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="611" cy="255" r="2.5" fill="#9cf0fb"/><circle cx="777" cy="241" r="2.5" fill="#b5a1ff"/>
+<polyline points="654,238 627,254 628,262" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="715,236 747,250 762,250" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="628" cy="262" r="2.5" fill="#9cf0fb"/><circle cx="762" cy="250" r="2.5" fill="#b5a1ff"/>
+<polyline points="671,246 638,266 645,270" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="700,245 738,262 747,258" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="645" cy="270" r="2.5" fill="#9cf0fb"/><circle cx="747" cy="258" r="2.5" fill="#b5a1ff"/>
+<polyline points="689,254 668,266 663,278" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="685,254 710,265 732,267" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="663" cy="278" r="2.5" fill="#9cf0fb"/><circle cx="732" cy="267" r="2.5" fill="#b5a1ff"/>
+<polyline points="706,261 679,277 680,285" fill="none" stroke="#5ce7fa" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><polyline points="670,263 702,277 717,276" fill="none" stroke="#b5a1ff" stroke-width="1.6" opacity=".65" stroke-linecap="round" stroke-linejoin="round"/><circle cx="680" cy="285" r="2.5" fill="#9cf0fb"/><circle cx="717" cy="276" r="2.5" fill="#b5a1ff"/></g>
+    <polygon points="592,201 688,244 688,258 592,215" fill="#214970" stroke="#6eb6dc" stroke-width="1.25" stroke-linejoin="round"/><polygon points="770,195 688,244 688,258 770,209" fill="#374169" stroke="#6eb6dc" stroke-width="1.25" stroke-linejoin="round"/><polygon points="674,152 770,195 688,244 592,201" fill="#29486b" stroke="#6eb6dc" stroke-width="1.25" stroke-linejoin="round"/>
+    <g><path d="M676 165L676 112" stroke="#7beaff" stroke-opacity=".40" stroke-dasharray="3 5"/><path d="M746 196L746 143" stroke="#7beaff" stroke-opacity=".40" stroke-dasharray="3 5"/><path d="M686 231L686 178" stroke="#7beaff" stroke-opacity=".40" stroke-dasharray="3 5"/><path d="M616 200L616 147" stroke="#7beaff" stroke-opacity=".40" stroke-dasharray="3 5"/></g>
+    <g class="chip-assembly">
+      <ellipse cx="681" cy="134" rx="96" ry="60" fill="url(#atmosphere)"/>
+      <g><polyline points="586,132 574,139" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="774,125 787,131" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="656,91 667,84" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="692,89 679,83" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="603,140 592,147" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="759,134 772,140" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="673,98 685,92" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="677,98 664,92" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="620,148 609,154" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="744,143 757,149" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="691,106 702,99" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="662,107 649,101" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="638,155 626,162" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="729,152 742,158" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="708,114 719,107" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="647,116 634,110" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="655,163 644,170" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="714,161 727,167" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="725,121 737,114" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="632,125 619,119" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="672,171 661,177" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="699,170 712,175" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="743,129 754,122" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="617,134 604,128" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="690,178 678,185" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="684,178 697,184" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="760,137 772,130" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="602,142 589,137" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="707,186 696,193" fill="none" stroke="#bdf5ff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="669,187 682,193" fill="none" stroke="#cabaff" stroke-width="2.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="777,144 789,137" fill="none" stroke="#84c3ff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/><polyline points="587,151 574,145" fill="none" stroke="#8b9fff" stroke-width="2.4" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <polygon points="597,135 687,175 687,188 597,148" fill="#365d87" stroke="#90b5df" stroke-width="1.25" stroke-linejoin="round"/><polygon points="765,129 687,175 687,188 765,142" fill="#4b477c" stroke="#90b5df" stroke-width="1.25" stroke-linejoin="round"/><polygon points="675,89 765,129 687,175 597,135" fill="url(#chip)" stroke="#90b5df" stroke-width="1.25" stroke-linejoin="round"/>
+      <polygon points="677,99 738,126 685,157 624,130" fill="url(#die)" stroke="#a9eafa" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M662 128h38m-19-10v20" stroke="#172b59" stroke-opacity=".50"/>
+      <text x="681" y="133" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="800" paint-order="stroke" stroke="#4575b6" stroke-width="3" fill="#f4ffff">AI</text>
+    </g>
+    <path d="M798 89h48m-24-24v48M509 252h26m-13-13v26" stroke="#7ce5ff" stroke-opacity=".38"/>
+    <circle cx="822" cy="89" r="3.5" fill="#a7f5ff"/><circle cx="522" cy="252" r="3" fill="#ad9bfa"/>
+    <path d="M758 38h92v26M464 272v28h89" stroke="#879bcc" stroke-opacity=".38" fill="none"/>
   </g>
-  <text class="headline" x="450" y="87" text-anchor="middle" font-family="system-ui, sans-serif" font-size="37" font-weight="700" fill="#f1f6ff">Building AI applications</text>
-  <text x="450" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" fill="#bde6ff">and full-stack web projects</text>
+  <rect x="1" y="1" width="898" height="338" rx="19" fill="none" stroke="#7184a6" stroke-opacity=".7" stroke-width="2"/>
 </svg>
