@@ -1,6 +1,6 @@
 # Huzaifa Yasin
 
-![Building AI applications and full-stack web projects](./assets/profile-banner.svg)
+![An exploded isometric AI processor and circuit board beside a title reading Applied AI and Full-stack](./assets/profile-banner.svg)
 
 **Computer Engineering student at SSUET · Class of 2027 · Karachi, Pakistan**
 
