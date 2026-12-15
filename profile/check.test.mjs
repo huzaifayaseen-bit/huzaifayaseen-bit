@@ -16,8 +16,8 @@ const data = await loadData();
 const files = (await readdir(dir)).filter((f) => f.endsWith('.svg'));
 const findAll = (s, regex) => [...s.matchAll(regex)];
 
-test('all 16 designs have paired, valid, independently decodable SVGs', async () => {
-  assert.equal(files.length, 32);
+test('all designs have paired, valid, independently decodable SVGs', async () => {
+  assert.equal(files.length, config.game ? 34 : 32);
   for (const name of files) {
     const src = await readFile(new URL(name, dir), 'utf8');
     const valid = XMLValidator.validate(src);
@@ -30,8 +30,8 @@ test('all 16 designs have paired, valid, independently decodable SVGs', async ()
       name,
     );
     if (name.startsWith('header-')) {
-      assert.equal(meta.height, 420);
-      assert.equal(findAll(src, /<rect [^>]*width="7\.9"/g).length, 1600);
+      assert.equal(meta.height, 358);
+      assert.doesNotMatch(src, /avatar\.jpg|portrait/);
     }
     if (name.startsWith('languages-'))
       assert.equal(findAll(src, /<rect [^>]*width="23" height="23"/g).length, 100);
@@ -58,8 +58,11 @@ test('all 16 designs have paired, valid, independently decodable SVGs', async ()
 
 test('README has alt text, the requested widths and one link per project or contact', () => {
   const pictures = findAll(md, /<picture>(.*?)<\/picture>/g);
-  assert.equal(pictures.length, 16);
-  assert.equal(findAll(md, /<a href="(?:https:\/\/|mailto:)[^"]+"><picture>.*?<\/picture><\/a>/g).length, 8);
+  assert.equal(pictures.length, config.game ? 17 : 16);
+  assert.equal(
+    findAll(md, /<a href="(?:https:\/\/|mailto:)[^"]+"><picture>.*?<\/picture><\/a>/g).length,
+    config.game ? 9 : 8,
+  );
   for (const [, picture] of pictures) {
     assert.match(picture, /prefers-color-scheme: dark/);
     assert.match(picture, /prefers-color-scheme: light/);
@@ -68,7 +71,7 @@ test('README has alt text, the requested widths and one link per project or cont
   }
   assert.deepEqual(
     findAll(md, /width="(\d+)%"/g).map((m) => +m[1]),
-    [100, 100, 100, 49, 49, 100, 100, 49, 49, 49, 49, 23, 23, 23, 23, 100],
+    [100, ...(config.game ? [100] : []), 100, 100, 49, 49, 100, 100, 49, 49, 49, 49, 23, 23, 23, 23, 100],
   );
   assert.equal(pixels(config.name).length, 7);
   assert.equal(pixels(config.name)[0].length, config.name.length * 6 - 1);
@@ -156,7 +159,7 @@ test('GraphQL paginates both connections, excludes fork bytes and handles true z
     { name: 'CSS', size: 5 },
   ]);
   const empty = { ...actual, languages: [], stars: 0, repos: 0 };
-  for (const { id, draw, alt } of layout(empty, [])
+  for (const { id, draw, alt } of layout(empty)
     .flat()
     .filter((c) => ['stats', 'languages', 'streak'].includes(c.id))) {
     const src = await draw('light').svg(alt);

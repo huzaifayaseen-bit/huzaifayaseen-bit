@@ -3,74 +3,91 @@ import { canvas, fit, group, logo, rect, repeat } from './svg.mjs';
 import { config as c, fmt, streaks, percentages } from './data.mjs';
 import { pixels } from './pixel-font.mjs';
 
-function header(mode, face) {
-  const card = canvas(mode, 1280, 420);
+// A square skyline echoes the playable game's dusk setting.
+function skyline(card, x, y, step, columns, height) {
+  const { p, square } = card;
+  return repeat(columns, (col) => {
+    const rows = height[Math.floor(col / 3) % height.length];
+    return repeat(rows, (row) => {
+      const lit = row % 3 === 1 && col % 3 === 1;
+      const color = lit ? p.accent : p.q[col % 3 === 0 ? 1 : 2];
+      return square(x + col * step, y - row * step, step - 2, color, 180 + col * 27 + row * 32);
+    });
+  });
+}
+
+function header(mode) {
+  const card = canvas(mode, 1280, 358);
   const { p, add, square, text, anim, mark } = card;
-  const start = 445,
-    end = 1226;
+  const start = 42;
+  const end = 1233;
   add(
-    repeat(1600, (i) => {
-      const col = i % 40,
-        row = Math.floor(i / 40),
-        shade = face[i];
-      const color = shade === null ? p.q[0] : p.face[mode === 'dark' ? shade : 6 - shade];
-      return square(
-        31 + col * 9,
-        31 + row * 9,
-        7.9,
-        color,
-        10 * col + 15 * row + ((i * 47) % 95),
-        'pop',
-        1.75,
-      );
-    }),
-  );
-  add(
-    mark(start, 55, '43./332/.21', 8),
-    text(start + 38, 74, '@' + c.username, 22, p.muted, 'start', anim(100, 'enter')),
+    mark(start, 39, '43./332/.21', 8),
+    text(start + 38, 58, '@' + c.username, 22, p.muted, 'start', anim(100, 'enter')),
+    skyline(card, 965, 273, 15, 18, [4, 7, 5, 8, 3, 6]),
+    mark(1038, 102, '.222./23.32/23..2/.222.', 12, 525),
   );
   if (c.status) {
     const fs = fit(c.status, 20, 325);
     add(
-      square(end - 24 - Math.round(c.status.length * fs * 0.6), 60, 12, p.q[3], 280),
-      text(end, 74, c.status, fs, p.q[4], 'end', anim(280, 'enter')),
+      square(end - 24 - Math.round(c.status.length * fs * 0.6), 44, 12, p.accent, 280),
+      text(end, 58, c.status, fs, p.accent, 'end', anim(280, 'enter')),
     );
   }
 
-  const rows = pixels(c.name),
-    cols = rows[0].length;
-  const step = Math.min(19, (end - start) / cols),
-    w = +(step * 0.86).toFixed(2);
-  const across = cols < 41 ? 41 : cols,
-    inset = Math.floor((across - cols) / 2);
+  const rows = pixels(c.name);
+  const cols = rows[0].length;
+  const across = Math.max(41, cols);
+  const step = Math.min(21, 845 / across);
+  const size = +(step * 0.86).toFixed(2);
   let seed = 136;
   const next = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32;
   const base = [],
     noise = [],
     ink = [],
     sweep = [];
-  for (let i = 0; i < across; i++)
+  for (let i = 0; i < across; i++) {
     for (let j = 0; j < 7; j++) {
-      const x = +(start + i * step).toFixed(2),
-        y = +(181 + (j - 3.5) * step).toFixed(2);
+      const x = +(start + i * step).toFixed(2);
+      const y = +(88 + j * step).toFixed(2);
       const t = Math.round(380 + (1120 * i) / across + j * 18);
-      base.push(square(x, y, w, p.q[0], undefined, 'pop', 3));
+      base.push(square(x, y, size, p.q[0]));
       const color = Math.floor(next() * 5);
-      if (color) noise.push(rect(x, y, w, w, p.q[color], 3, anim(t, 'noise') + ' opacity="0"'));
-      if (rows[j][i - inset] === '1') {
-        ink.push(square(x, y, w, p.q[mode === 'light' ? (j >= 5 ? 4 : 3) : j < 2 ? 4 : 3], t, 'letter', 3));
-        sweep.push(rect(x, y, w, w, '#FFF3DE', 3, anim(1660 + i * 18, 'shine') + ' opacity="0"'));
+      if (color) noise.push(rect(x, y, size, size, p.q[color], 3, anim(t, 'noise') + ' opacity="0"'));
+      if (rows[j][i] === '1') {
+        const shade = mode === 'light' ? (j >= 5 ? 4 : 3) : j < 3 ? 4 : 3;
+        ink.push(square(x, y, size, p.q[shade], t, 'letter', 3));
+        sweep.push(rect(x, y, size, size, '#FFF3DE', 3, anim(1660 + i * 18, 'shine') + ' opacity="0"'));
       }
     }
+  }
   add(base.join(''), noise.join(''), ink.join(''), sweep.join(''));
   add(
-    text(start, 306, c.role, fit(c.role, 27, 782), p.fg, 'start', anim(1050, 'enter')),
+    text(start, 276, c.role, fit(c.role, 27, 840), p.fg, 'start', anim(1050, 'enter')),
     group(
       anim(1230, 'enter'),
-      logo('location', start - 2, 339, 24, p.q[4]) +
-        text(start + 32, 359, c.location, fit(c.location, 21, 225), p.muted) +
-        square(start + 272, 348, 7, p.q[2]) +
-        text(start + 303, 359, c.education, fit(c.education, 21, 475), p.muted),
+      logo('location', start - 2, 307, 24, p.q[4]) +
+        text(start + 32, 327, c.location, fit(c.location, 21, 225), p.muted) +
+        square(start + 272, 316, 7, p.q[2]) +
+        text(start + 303, 327, c.education, fit(c.education, 21, 530), p.muted),
+    ),
+  );
+  return card;
+}
+
+function featuredGame(mode, game) {
+  const card = canvas(mode, 1280, 161);
+  const { p, add, text, anim, mark } = card;
+  add(
+    mark(44, 48, '...4../..44../.4444./444444/..44..', 10),
+    text(129, 62, game.name, fit(game.name, 37, 720), p.fg, 'start', anim(180, 'enter')),
+    text(130, 101, game.description, fit(game.description, 21, 812), p.muted, 'start', anim(380, 'enter')),
+    text(130, 132, game.controls, fit(game.controls, 17, 812), p.muted, 'start', anim(560, 'enter')),
+    group(
+      anim(680, 'enter'),
+      rect(942, 52, 288, 57, p.accentBg, 9) +
+        text(964, 89, 'Play in Browser', 24, p.accent) +
+        logo('arrow', 1179, 68, 23, p.accent),
     ),
   );
   return card;
@@ -355,7 +372,7 @@ function footer(mode) {
   return card;
 }
 
-export function layout(d, face) {
+export function layout(d) {
   const label = d.sample ? 'Sample data. ' : '';
   const { current, longest } = streaks(d.days);
   const { instagram, github, linkedin, email } = c.links;
@@ -386,10 +403,22 @@ export function layout(d, face) {
     [
       one(
         'header',
-        (mode) => header(mode, face),
+        header,
         [c.fullName, c.role, c.location, c.education, c.status].filter(Boolean).join(' · '),
       ),
     ],
+    ...(c.game
+      ? [
+          [
+            one(
+              'rooftop-sprint',
+              (mode) => featuredGame(mode, c.game),
+              'Play ' + c.game.name + ' in browser. ' + c.game.description + ' ' + c.game.controls,
+              c.game.url,
+            ),
+          ],
+        ]
+      : []),
     [one('about', about, 'About. ' + c.about.map((a) => a.date + ' — ' + a.message).join('. '))],
     [one('stack', stack, 'Tech stack. ' + c.stack.join(', '))],
     [

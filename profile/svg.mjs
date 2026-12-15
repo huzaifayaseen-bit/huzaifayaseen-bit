@@ -1,27 +1,27 @@
-import { fileURLToPath } from 'node:url';
 import { readFile } from 'node:fs/promises';
 import * as icons from 'simple-icons';
 import subsetFont from 'subset-font';
-import sharp from 'sharp';
 
 export const themes = {
   light: {
-    bg: '#FBF3EC',
-    border: '#EAD3CC',
-    fg: '#1E0B0C',
-    muted: '#7A5E5A',
-    q: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    face: ['#FFDBCF', '#F9B8A8', '#F58877', '#ED5147', '#CC151F', '#8A1018', '#460D14'],
-    lang: ['#9A0B10', '#E1141A', '#F07870', '#F7B2A8', '#A66362', '#50252A'],
+    bg: '#F4F5FC',
+    border: '#D9DDF0',
+    fg: '#1B2340',
+    muted: '#515D7A',
+    q: ['#E6E9F6', '#BAC9E4', '#80AECC', '#285D8D', '#193F70'],
+    accent: '#805310',
+    accentBg: '#FFE6B3',
+    lang: ['#285D8D', '#367E89', '#6664A0', '#BC8550', '#7A91B5', '#AAC8DC'],
   },
   dark: {
-    bg: '#140A0B',
-    border: '#2E1A1C',
-    fg: '#FBF3EC',
-    muted: '#A98F8B',
-    q: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    face: ['#440D10', '#791017', '#B1121B', '#E4272D', '#FF605D', '#FF9990', '#FFCEB9'],
-    lang: ['#FF5A5E', '#B91822', '#F18D83', '#FFD0BC', '#A86F75', '#692432'],
+    bg: '#151C34',
+    border: '#313C5B',
+    fg: '#F2F4FF',
+    muted: '#AFBBD6',
+    q: ['#242E4B', '#364568', '#4B7294', '#5BAFD4', '#8FE6EC'],
+    accent: '#FFD083',
+    accentBg: '#433544',
+    lang: ['#8FE6EC', '#609DC8', '#9290CF', '#FFD083', '#627CA6', '#526881'],
   },
 };
 export const esc = (str) =>
@@ -189,46 +189,4 @@ export function logo(name, x, y, size, color) {
     ? `fill="${color}" d="${d}"`
     : `fill="none" stroke="${color}" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="${iconPaths[key] ?? iconPaths.generic}"`;
   return `<path transform="translate(${x} ${y}) scale(${size / 24})" ${path}/>`;
-}
-
-// Optional source-pixel polygon isolates a face even against a textured background.
-function inside(x, y, polygon) {
-  let yes = false;
-  for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
-    const [a, b] = polygon[i],
-      [c, d] = polygon[j];
-    if (b > y !== d > y && x < ((c - a) * (y - b)) / (d - b) + a) yes = !yes;
-  }
-  return yes;
-}
-export async function portrait({ file, crop, outline }) {
-  const img = sharp(fileURLToPath(new URL(file, import.meta.url))).autoOrient();
-  const { width, height } = (await img.metadata()).autoOrient;
-  const size = crop?.size ?? Math.min(width, height);
-  const left = crop?.left ?? Math.floor((width - size) / 2),
-    top = crop?.top ?? Math.floor((height - size) / 2);
-  const buf = await img
-    .extract({ left, top, width: size, height: size })
-    .resize(40, 40)
-    .toColourspace('srgb')
-    .ensureAlpha()
-    .raw()
-    .toBuffer();
-  const values = Array.from({ length: 1600 }, (_, i) => {
-    const [r, g, b, a] = buf.subarray(i * 4, i * 4 + 4);
-    const x = left + (((i % 40) + 0.5) * size) / 40,
-      y = top + ((Math.floor(i / 40) + 0.5) * size) / 40;
-    if (
-      a < 80 ||
-      (outline?.length ? !inside(x, y, outline) : Math.hypot(r - buf[0], g - buf[1], b - buf[2]) < 32)
-    )
-      return null;
-    return 0.3 * r + 0.59 * g + 0.11 * b;
-  });
-  const sorted = values.filter((v) => v !== null).sort((a, b) => a - b);
-  const lo = sorted[Math.floor(sorted.length * 0.05)],
-    hi = sorted[Math.floor(sorted.length * 0.97)];
-  return values.map((v) =>
-    v === null ? null : Math.max(0, Math.min(6, Math.round((6 * (v - lo)) / Math.max(1, hi - lo)))),
-  );
 }
