@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+<a href="https://huzaifayaseen-bit.github.io/rooftop-sprint/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/rooftop-sprint-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/rooftop-sprint-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/rooftop-sprint-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/rooftop-sprint-light.svg"><img src="./profile/cards/rooftop-sprint-light.svg" width="100%" alt="Play Rooftop Sprint in browser. Jump the rooftops, climb the tower and reach the delivery beacon. Three.js · Keyboard controls"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/about-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="About. Now — Build rooftop routes for The Last Delivery. This week — Learn how to time wall climbs and landings in Unity. Dec 2026 — Ship CareerVerse to track applications and interviews. 2023 — Start Computer Engineering at SSUET"></picture>
 </p>
 
@@ -13,12 +17,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/stats-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="10 Commits, 2 PRs, 0 Issues, 0 Stars, 16 Repos, 2 followers."></picture>
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/languages-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by repository bytes. Python 30%, C# 29%, TypeScript 21%, PowerShell 5%, JavaScript 4%, Other 11%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/stats-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="13 Commits, 2 PRs, 0 Issues, 0 Stars, 17 Repos, 2 followers."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/languages-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by repository bytes. HTML 26%, Python 22%, C# 22%, TypeScript 16%, PowerShell 4%, Other 10%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="28 contributions from Dec 16, 2025 - Dec 15, 2026. Current streak 2 days (Dec 14 - Dec 15, 2026). Longest 4 days (May 6 - May 9, 2026)."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="32 contributions from Dec 16, 2025 - Dec 15, 2026. Current streak 2 days (Dec 14 - Dec 15, 2026). Longest 4 days (May 6 - May 9, 2026)."></picture>
 </p>
 
 <p align="center">

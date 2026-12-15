@@ -31,24 +31,24 @@ text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatur
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 #still:target *{animation:none!important}
 </style>
-<rect x="1" y="1" width="1278" height="332" rx="21" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
-<rect x="40" y="34" width="6" height="6" rx="1" fill="#9A0B10" class="pop0"/><rect x="40" y="41" width="6" height="6" rx="1" fill="#9A0B10" class="pop1"/><rect x="47" y="41" width="6" height="6" rx="1" fill="#E1141A" class="pop3"/><rect x="61" y="41" width="6" height="6" rx="1" fill="#E1141A" class="pop5"/><rect x="40" y="48" width="6" height="6" rx="1" fill="#9A0B10" class="pop3"/><rect x="54" y="48" width="6" height="6" rx="1" fill="#E1141A" class="pop5"/><rect x="40" y="55" width="6" height="6" rx="1" fill="#9A0B10" class="pop4"/>
-<text x="86" y="58" font-size="30" fill="#1E0B0C" text-anchor="start" class="enter3" stroke="#1E0B0C" stroke-width=".45">About</text>
-<text x="1236" y="57" font-size="21" fill="#7A5E5A" text-anchor="end" class="enter4">$ git log --graph</text>
-<rect x="29" y="87" width="1222" height="49" rx="8" fill="#F1E2DD" class="enter9"/>
-<rect x="50" y="111" width="4" height="57" rx="0" fill="#F08A80" class="draw14"/>
-<rect x="43" y="102" width="18" height="18" rx="4" fill="#E1141A" class="pop11"/>
-<rect x="48" y="107" width="8" height="8" rx="1" fill="#FBF3EC" class="pop14"/>
-<g class="enter15"><text x="89" y="119" font-size="23" fill="#9A0B10" text-anchor="start">0e05ea3</text><text x="205" y="118" font-size="21" fill="#9A0B10" text-anchor="start">(HEAD -&gt; main)</text><text x="403" y="119" font-size="24" fill="#1E0B0C" text-anchor="start">Build rooftop routes for The Last Delivery</text><text x="1227" y="118" font-size="20" fill="#7A5E5A" text-anchor="end">&lt;Now&gt;</text></g>
-<rect x="50" y="168" width="4" height="57" rx="0" fill="#F08A80" class="draw28"/>
-<rect x="43" y="159" width="18" height="18" rx="4" fill="#F08A80" class="pop25"/>
-<rect x="48" y="164" width="8" height="8" rx="1" fill="#9A0B10" class="pop28"/>
-<g class="enter29"><text x="89" y="176" font-size="23" fill="#9A0B10" text-anchor="start">87fbb19</text><text x="209" y="176" font-size="24" fill="#1E0B0C" text-anchor="start">Learn how to time wall climbs and landings in Unity</text><text x="1227" y="175" font-size="20" fill="#7A5E5A" text-anchor="end">&lt;This week&gt;</text></g>
-<rect x="50" y="225" width="4" height="57" rx="0" fill="#F08A80" class="draw43"/>
-<rect x="43" y="216" width="18" height="18" rx="4" fill="#F08A80" class="pop39"/>
-<rect x="48" y="221" width="8" height="8" rx="1" fill="#9A0B10" class="pop43"/>
-<g class="enter44"><text x="89" y="233" font-size="23" fill="#9A0B10" text-anchor="start">77d039e</text><text x="209" y="233" font-size="24" fill="#1E0B0C" text-anchor="start">Ship CareerVerse to track applications and interviews</text><text x="1227" y="232" font-size="20" fill="#7A5E5A" text-anchor="end">&lt;Dec 2026&gt;</text></g>
-<rect x="43" y="273" width="18" height="18" rx="4" fill="#F08A80" class="pop54"/>
-<rect x="48" y="278" width="8" height="8" rx="1" fill="#9A0B10" class="pop57"/>
-<g class="enter58"><text x="89" y="290" font-size="23" fill="#9A0B10" text-anchor="start">2d45915</text><text x="209" y="290" font-size="24" fill="#1E0B0C" text-anchor="start">Start Computer Engineering at SSUET</text><text x="1227" y="289" font-size="20" fill="#7A5E5A" text-anchor="end">&lt;2023&gt;</text></g>
+<rect x="1" y="1" width="1278" height="332" rx="21" fill="#F4F5FC" stroke="#D9DDF0" stroke-width="2"/>
+<rect x="40" y="34" width="6" height="6" rx="1" fill="#193F70" class="pop0"/><rect x="40" y="41" width="6" height="6" rx="1" fill="#193F70" class="pop1"/><rect x="47" y="41" width="6" height="6" rx="1" fill="#285D8D" class="pop3"/><rect x="61" y="41" width="6" height="6" rx="1" fill="#285D8D" class="pop5"/><rect x="40" y="48" width="6" height="6" rx="1" fill="#193F70" class="pop3"/><rect x="54" y="48" width="6" height="6" rx="1" fill="#285D8D" class="pop5"/><rect x="40" y="55" width="6" height="6" rx="1" fill="#193F70" class="pop4"/>
+<text x="86" y="58" font-size="30" fill="#1B2340" text-anchor="start" class="enter3" stroke="#1B2340" stroke-width=".45">About</text>
+<text x="1236" y="57" font-size="21" fill="#515D7A" text-anchor="end" class="enter4">$ git log --graph</text>
+<rect x="29" y="87" width="1222" height="49" rx="8" fill="#E6E9F6" class="enter9"/>
+<rect x="50" y="111" width="4" height="57" rx="0" fill="#80AECC" class="draw14"/>
+<rect x="43" y="102" width="18" height="18" rx="4" fill="#285D8D" class="pop11"/>
+<rect x="48" y="107" width="8" height="8" rx="1" fill="#F4F5FC" class="pop14"/>
+<g class="enter15"><text x="89" y="119" font-size="23" fill="#193F70" text-anchor="start">0e05ea3</text><text x="205" y="118" font-size="21" fill="#193F70" text-anchor="start">(HEAD -&gt; main)</text><text x="403" y="119" font-size="24" fill="#1B2340" text-anchor="start">Build rooftop routes for The Last Delivery</text><text x="1227" y="118" font-size="20" fill="#515D7A" text-anchor="end">&lt;Now&gt;</text></g>
+<rect x="50" y="168" width="4" height="57" rx="0" fill="#80AECC" class="draw28"/>
+<rect x="43" y="159" width="18" height="18" rx="4" fill="#80AECC" class="pop25"/>
+<rect x="48" y="164" width="8" height="8" rx="1" fill="#193F70" class="pop28"/>
+<g class="enter29"><text x="89" y="176" font-size="23" fill="#193F70" text-anchor="start">87fbb19</text><text x="209" y="176" font-size="24" fill="#1B2340" text-anchor="start">Learn how to time wall climbs and landings in Unity</text><text x="1227" y="175" font-size="20" fill="#515D7A" text-anchor="end">&lt;This week&gt;</text></g>
+<rect x="50" y="225" width="4" height="57" rx="0" fill="#80AECC" class="draw43"/>
+<rect x="43" y="216" width="18" height="18" rx="4" fill="#80AECC" class="pop39"/>
+<rect x="48" y="221" width="8" height="8" rx="1" fill="#193F70" class="pop43"/>
+<g class="enter44"><text x="89" y="233" font-size="23" fill="#193F70" text-anchor="start">77d039e</text><text x="209" y="233" font-size="24" fill="#1B2340" text-anchor="start">Ship CareerVerse to track applications and interviews</text><text x="1227" y="232" font-size="20" fill="#515D7A" text-anchor="end">&lt;Dec 2026&gt;</text></g>
+<rect x="43" y="273" width="18" height="18" rx="4" fill="#80AECC" class="pop54"/>
+<rect x="48" y="278" width="8" height="8" rx="1" fill="#193F70" class="pop57"/>
+<g class="enter58"><text x="89" y="290" font-size="23" fill="#193F70" text-anchor="start">2d45915</text><text x="209" y="290" font-size="24" fill="#1B2340" text-anchor="start">Start Computer Engineering at SSUET</text><text x="1227" y="289" font-size="20" fill="#515D7A" text-anchor="end">&lt;2023&gt;</text></g>
 </svg>
