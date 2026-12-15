@@ -1,0 +1,18 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="296" height="98" viewBox="0 0 296 98" role="img" aria-labelledby="title">
+<title id="title">Repositories · Huzaifa Yasin</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAARwAA8AAAAACFAAAAQZAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVDYAVBEICoV4hHgLGAABNgIkAywEIAWEHAcgG7MGyC4G7Ib6IrRMsCgxlMxjWeTy5nNYBM/TXPn+TLK3mTkqMARKCGkdcbYyq0okSVURWkBSQO7g73XuBTENFRVE/V/zqfyiPpHeZUJXJtPRt4FJRnhArt+770/k/mnzlmZx85Y3z04kgQCg/gd4LRv5V5fq7X+3TxnvIA8YinGolM6lUmkWKg0oBN1Lw3iz6IPkNRjLBFCj4LYLojaOaCI0BIWAQgCgaEITLpco4BECjPpKUNehzd2QwAFUCkCA0ZJI1IjYrNfEQgjSAEjSCaf7FcRCHakcGLVZHuiC/oCCx9MXO0deALjORAtRWcVjWA+X9o2B+r57BmpUL4HGYgmRpUB1FGgu6r2MWaCA3y88qgShaH5QCgACVEmD6v0WXhujP6BwpXOOiRAsbOEvahwxJ84ddcg+exNeSgj23RIAFkBNQBH4AbIBFL63S4FuSaPEf3Dn1TWmanHt4podslOsa/NPnpA8Hj4jaaZR2uYfSe6hMQvSp09Fcs+eDRUolDzIq27Vs48fzzLfld6HaZVYbaRIWUBnAuSm5h+JbpxXPcW12Dk3ZJGWm/SptDFTGAIwS959ps+t1lU0tAdvWOe1dvJq0Ft1ybhJLkwxhy4aWnOZ5ILfc4F2U5Q+FW3E+ojnmzCxlpXHVclds/krJJfHv/w6bLnBOu5taAh87wr2d7QcF3Or/F/f//NXgbwYvMRgHvdw/cNxZKiuma5cbapbbr+NlCQwnzJkY1dhdbmd62G+75n/A2OfX5NOxrVfT61AnoNIn6xkB0bGLFVTO8VZbwRN/Y3IcBay0Wl3/UXEhpeM+71cHReyA8c3VXdNhsdP+ylG23WW6vamSrZuVHIkLu6aBlx40FUb8Tk/wsKR4FKeZ6B1sGUABSZEq2WWSFf9hnkQ8vM+M0WGatWiLL1VO81/44bnx4Z4M4smD29ome6aEg3gtthBa0WvLUTKncalDlSXOLdoxujGdqYPA3Pr6W4qPYn3H15z+Gn8tEFoOo6Rf1ocNq44aiE8akIfokZiQIYZyAAwFqiTLoUC6uzs+Tq3Yqyk9/+s1t8BXj08fgjg1cv7f3pV8tR0/R3IUAAEX8vYZxxhKqpPgeK5bNs1yF3tITSSrb5GBpNQ/0kqwBsEWDvJOk1mncs0BYxtoknsAZf5WGpFRy9apdhxrdYXM+iMa111tWoy2uM1CBSqSaGENMIuJQlMRARNCGmwYEIANqUPgvkwFjRCFlSaMwELmdeCCCGUuiBBWCUiYFovZM48bL1K01HR0dJas2fXqJJ9Tehcz2dRwIQ5oQCt6qY7qxBhq+ZuU6bpaMIUrbsFqIv1Uu3m0vIMZEo05bVIywxiDnJL1jT5vxY2z0ZNzQdbwFg0SWUKEaTeYVL1G6SlonmGVY4OIAA=) format('woff2')}
+text{font-family:'JetBrains Mono',monospace;font-weight:600;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.flip2{transform-box:fill-box;transform-origin:center;animation:flip2 12s ease-in-out infinite}@keyframes flip2{0%,0.4%{opacity:0;transform:scaleX(.05)}4.1000000000000005%,95.05%{opacity:1;transform:none}100%{opacity:0;transform:scale(.9)}}
+.enter10{transform-box:fill-box;transform-origin:center;animation:enter10 12s ease-in-out infinite}@keyframes enter10{0%,2%{opacity:0;transform:translateY(6px)}4.4%,95.25%{opacity:1;transform:none}100%{opacity:0;transform:scale(.9)}}
+.enter20{transform-box:fill-box;transform-origin:center;animation:enter20 12s ease-in-out infinite}@keyframes enter20{0%,4%{opacity:0;transform:translateY(6px)}6.4%,95.5%{opacity:1;transform:none}100%{opacity:0;transform:scale(.9)}}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+#still:target *{animation:none!important}
+</style>
+<rect x="1" y="1" width="294" height="96" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip2"><path transform="translate(24 32) scale(1.4166666666666667)" fill="none" stroke="#FBF3EC" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="M3 5H10L12 8H21V20H3Z M3 8H12"/></g>
+<text x="76" y="58" font-size="21" fill="#FBF3EC" text-anchor="start" class="enter10">Repositories</text>
+<g class="enter20"><path transform="translate(246 36) scale(1.0833333333333333)" fill="none" stroke="#FF5A5E" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="M6 18L18 6 M6 6H18V18"/></g>
+</svg>
