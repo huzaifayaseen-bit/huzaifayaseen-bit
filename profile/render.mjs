@@ -26,8 +26,9 @@ for (const row of rows) {
   for (const { id, alt, url, draw } of row) {
     if (url !== undefined && !/^(https:\/\/|mailto:)\S+$/i.test(url))
       throw new Error(`Invalid link for ${id}`);
-    for (const mode of ['light', 'dark']) files.set(`${id}-${mode}.svg`, await draw(mode).svg(alt));
-    const path = `./profile/cards/${id}`;
+    const cardName = id + '-blue-hour';
+    for (const mode of ['light', 'dark']) files.set(`${cardName}-${mode}.svg`, await draw(mode).svg(alt));
+    const path = `./profile/cards/${cardName}`;
     // The fragment also handles image viewers that do not forward motion preferences to SVGs.
     const tag = `<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="${path}-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="${path}-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="${path}-light.svg"><img src="${path}-light.svg" width="${width}%" alt="${esc(alt)}"></picture>`;
     elements.push(url ? `<a href="${esc(url)}">${tag}</a>` : tag);
@@ -35,9 +36,9 @@ for (const row of rows) {
   readme.push(`<p align="center">\n${elements.join('\n')}\n</p>\n`);
 }
 for (const [name, src] of files) await writeFile(new URL(name, dir), src);
-// Remove generated optional cards that were disabled in config.
+// Retire old card filenames and optional cards that were disabled.
 for (const old of await readdir(dir)) {
-  if (/^(link-(instagram|repos)|rooftop-sprint)-(light|dark)\.svg$/.test(old) && !files.has(old))
+  if (/^(header|about|stack|stats|languages|streak|projects|project-[1-4]|link-(instagram|repos|github|linkedin|email)|footer|rooftop-sprint)(-blue-hour)?-(light|dark)\.svg$/.test(old) && !files.has(old))
     await unlink(new URL(old, dir));
 }
 await writeFile(new URL('../README.md', import.meta.url), readme.join('\n'));
