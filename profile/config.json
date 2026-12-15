@@ -1,0 +1,64 @@
+{
+  "username": "huzaifayaseen-bit",
+  "name": "Huzaifa",
+  "fullName": "Huzaifa Yasin",
+  "role": "Full-stack developer building multi-agent AI apps",
+  "location": "Karachi, Pakistan",
+  "education": "Computer Engineering, SSUET '27",
+  "status": "Open to internships",
+  "photo": {
+    "file": "assets/avatar.jpg",
+    "crop": { "left": 33, "top": 0, "size": 377 },
+    "outline": [[0,402],[50,367],[94,344],[147,315],[163,290],[161,279],[143,270],[119,238],[105,208],[93,192],[82,151],[87,97],[105,63],[147,30],[189,13],[246,5],[281,13],[322,31],[335,49],[327,70],[308,89],[315,123],[326,143],[327,171],[320,180],[329,207],[321,221],[330,235],[325,252],[322,284],[313,300],[298,307],[325,309],[361,326],[413,346],[459,383],[459,459],[0,459]]
+  },
+  "about": [
+    { "message": "Build rooftop routes for The Last Delivery", "date": "Now" },
+    { "message": "Learn how to time wall climbs and landings in Unity", "date": "This week" },
+    { "message": "Ship CareerVerse to track applications and interviews", "date": "Dec 2026" },
+    { "message": "Start Computer Engineering at SSUET", "date": "2023" }
+  ],
+  "stack": [
+    "TypeScript", "Next.js", "React", "Tailwind CSS", "JavaScript", "HTML5", "Python", "FastAPI",
+    "PostgreSQL", "SQLAlchemy", "Firebase", "Docker", "Git", "GitHub", "Unity", "C#"
+  ],
+  "projects": [
+    {
+      "name": "my-first-multiagent",
+      "url": "https://github.com/huzaifayaseen-bit/my-first-multiagent",
+      "description": "Follow a university assignment through six stages of an AI workflow.",
+      "language": "TypeScript",
+      "tags": ["Agents", "FastAPI", "Next.js"],
+      "icon": "agents"
+    },
+    {
+      "name": "ecommerce-saas",
+      "url": "https://github.com/huzaifayaseen-bit/ecommerce-saas",
+      "description": "Onboard stores, approve accounts and keep each company’s data separate.",
+      "language": "TypeScript",
+      "tags": ["SaaS", "PostgreSQL"],
+      "icon": "store"
+    },
+    {
+      "name": "artwork_portfolio",
+      "url": "https://github.com/huzaifayaseen-bit/artwork_portfolio",
+      "description": "Browse artwork, estimate a commission and draft a brief for the artist.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Gallery"],
+      "icon": "art"
+    },
+    {
+      "name": "TheLastDelivery",
+      "url": "https://github.com/huzaifayaseen-bit/TheLastDelivery",
+      "description": "Climb walls and jump between rooftops in a Unity parkour prototype.",
+      "language": "C#",
+      "tags": ["Unity", "Parkour", "3D"],
+      "icon": "city"
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/huzaifayaseen-bit",
+    "linkedin": "https://www.linkedin.com/in/huzaifa-yasin-28661939b/",
+    "email": "huzaifayasin01234@gmail.com"
+  }
+}
