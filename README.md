@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/streak-blue-hour-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-blue-hour-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-blue-hour-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-blue-hour-light.svg"><img src="./profile/cards/streak-blue-hour-light.svg" width="100%" alt="34 contributions from Dec 19, 2025 - Dec 18, 2026. Current streak 0 days (No active days). Longest 4 days (May 6 - May 9, 2026)."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/streak-blue-hour-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-blue-hour-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-blue-hour-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-blue-hour-light.svg"><img src="./profile/cards/streak-blue-hour-light.svg" width="100%" alt="34 contributions from Dec 20, 2025 - Dec 19, 2026. Current streak 0 days (No active days). Longest 4 days (May 6 - May 9, 2026)."></picture>
 </p>
 
 <p align="center">
